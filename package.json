@@ -1,0 +1,18 @@
+{
+  "name": "discord-auto-quest",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node tests/shared.test.ts && node tests/manifest.test.ts && node tests/engine.test.ts && node tests/pacing.test.ts && node tests/background.test.ts && node tests/ui.test.ts && node tests/panel-lifecycle.test.ts",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/chrome": "0.3.10",
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}

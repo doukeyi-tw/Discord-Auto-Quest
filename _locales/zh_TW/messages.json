@@ -1,0 +1,271 @@
+{
+  "actionStart": {
+    "message": "開始執行任務"
+  },
+  "actionForceReset": {
+    "message": "重製"
+  },
+  "actionStop": {
+    "message": "停止"
+  },
+  "appDescription": {
+    "message": "在瀏覽器中自動完成 Discord 任務，無須任何手動操作"
+  },
+  "appName": {
+    "message": "Discord Auto Quest"
+  },
+  "buttonError": {
+    "message": "發生錯誤"
+  },
+  "buttonExtensionError": {
+    "message": "擴充功能錯誤"
+  },
+  "buttonRunning": {
+    "message": "執行中…"
+  },
+  "buttonStarting": {
+    "message": "啟動中…"
+  },
+  "buttonStopping": {
+    "message": "停止中…"
+  },
+  "creditsBy": {
+    "message": "製作者 "
+  },
+  "panelEmpty": {
+    "message": "尚未開始執行任務"
+  },
+  "panelEyebrow": {
+    "message": "Boring Team"
+  },
+  "progressClaimDisabled": {
+    "message": "無法領取"
+  },
+  "progressClaimChecking": {
+    "message": "確認中…"
+  },
+  "progressClaimUnconfirmed": {
+    "message": "未確認領取"
+  },
+  "progressClaimManual": {
+    "message": "立即領取"
+  },
+  "progressClaimMissing": {
+    "message": "找不到",
+    "description": "Row action after the quest card could not be found"
+  },
+  "progressClaimNoButton": {
+    "message": "沒有領取鈕"
+  },
+  "progressClaimed": {
+    "message": "已領取"
+  },
+  "progressEnrolling": {
+    "message": "接取中…"
+  },
+  "progressFailed": {
+    "message": "失敗"
+  },
+  "progressLocked": {
+    "message": "無法接取"
+  },
+  "progressSkipped": {
+    "message": "已略過"
+  },
+  "progressUnsupported": {
+    "message": "不支援"
+  },
+  "reasonClaimDisabled": {
+    "message": "領取按鈕目前停用，通常要先完成頁面上的驗證碼。"
+  },
+  "reasonClaimManual": {
+    "message": "會按下這張任務卡上的領取按鈕。"
+  },
+  "reasonClaimMissing": {
+    "message": "在頁面上找不到這個任務，捲動任務列表或重新整理看看。",
+    "description": "Tooltip when the quest card could not be found"
+  },
+  "reasonClaimNoButton": {
+    "message": "這張卡片上找不到領取按鈕，可能已經領過或任務還沒完成。"
+  },
+  "reasonEnrollmentBlocked": {
+    "message": "接取功能暫時封鎖"
+  },
+  "reasonExpired": {
+    "message": "已過期"
+  },
+  "reasonNotAccepted": {
+    "message": "尚未接取"
+  },
+  "reasonRegionLocked": {
+    "message": "你所在的地區無法接取此任務"
+  },
+  "reasonUnsupported": {
+    "message": "這種任務類型沒有自動化"
+  },
+  "statusAllCompleted": {
+    "message": "全部任務已完成"
+  },
+  "statusCancelled": {
+    "message": "已停止"
+  },
+  "statusDone": {
+    "message": "完成"
+  },
+  "statusIdle": {
+    "message": "待命"
+  },
+  "statusNoActiveQuests": {
+    "message": "沒有進行中的任務"
+  },
+  "statusQuestsFailed": {
+    "message": "$COUNT$ 個任務失敗",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "statusSuspended": {
+    "message": "任務存取已暫停"
+  },
+  "statusScanning": {
+    "message": "掃描中…"
+  },
+  "statusCooldown": {
+    "message": "冷卻中 {time}"
+  },
+  "statusCooldownDone": {
+    "message": "冷卻結束，可重新開始"
+  },
+  "statusCircuitAuth": {
+    "message": "登入失效，已緊急停止"
+  },
+  "statusCircuitForbidden": {
+    "message": "Discord 拒絕請求，已緊急停止"
+  },
+  "statusCircuitQuestRestricted": {
+    "message": "Quest 存取受限，已緊急停止"
+  },
+  "statusCircuitAccount": {
+    "message": "帳號異常訊號，已緊急停止"
+  },
+  "statusStructureChanged": {
+    "message": "Discord 結構已變更"
+  },
+  "statusNetworkTimeout": {
+    "message": "網路逾時"
+  },
+  "statusNotQuestHome": {
+    "message": "不在 Quest 任務頁"
+  },
+  "statusNotAccepted": {
+    "message": "任務尚未接受"
+  },
+  "statusNoResponse": {
+    "message": "引擎沒有回應，請按重製"
+  },
+  "statusBusy": {
+    "message": "另一個分頁正在執行"
+  },
+  "statusWaiting": {
+    "message": "待機中"
+  },
+  "summaryDiagnostic": {
+    "message": "診斷：{code}"
+  },
+  "summaryNextScan": {
+    "message": "下次掃描 {time}"
+  },
+  "summaryProgress": {
+    "message": "已完成 {done}/{total}"
+  },
+  "togglePanel": {
+    "message": "顯示任務進度"
+  },
+  "unknownQuest": {
+    "message": "未知任務"
+  },
+  "optionsTitle": {
+    "message": "任務設定"
+  },
+  "optionsLede": {
+    "message": "調整自動化開關、併發數與請求節奏。變更會在下次開始執行時套用。"
+  },
+  "optionsAutomation": {
+    "message": "自動化"
+  },
+  "optionsAutoStart": {
+    "message": "進入任務頁自動開始"
+  },
+  "optionsAutoStartHint": {
+    "message": "開啟 /quest-home 後等待 3 秒自動啟動。"
+  },
+  "optionsAutoEnroll": {
+    "message": "自動接取任務"
+  },
+  "optionsAutoEnrollHint": {
+    "message": "只接取尚未開始且類型受支援的任務。"
+  },
+  "optionsAutoRescan": {
+    "message": "完成後定期重掃"
+  },
+  "optionsAutoRescanHint": {
+    "message": "每 5 分鐘重新檢查一次新任務。"
+  },
+  "optionsVideoProbe": {
+    "message": "影片倍速探測"
+  },
+  "optionsVideoProbeHint": {
+    "message": "連續全額授予後小幅提高上限，遇到限制立即收回。"
+  },
+  "optionsPacing": {
+    "message": "併發與節奏"
+  },
+  "optionsConcurrency": {
+    "message": "同時執行的任務數"
+  },
+  "optionsConcurrencyHint": {
+    "message": "1–10，預設 5。"
+  },
+  "optionsVideoStepMs": {
+    "message": "影片步進間隔（毫秒）"
+  },
+  "optionsVideoStepMsHint": {
+    "message": "500–5000，預設 1000。"
+  },
+  "optionsLogging": {
+    "message": "記錄"
+  },
+  "optionsLogLevel": {
+    "message": "Console 日誌層級"
+  },
+  "optionsLogSilent": {
+    "message": "silent（關閉）"
+  },
+  "optionsLogError": {
+    "message": "error（只記錯誤）"
+  },
+  "optionsLogWarn": {
+    "message": "warn（警告與錯誤）"
+  },
+  "optionsLogInfo": {
+    "message": "info（完整）"
+  },
+  "optionsSave": {
+    "message": "儲存設定"
+  },
+  "optionsSaved": {
+    "message": "已儲存。下次開始執行時套用。"
+  },
+  "optionsLoadFailed": {
+    "message": "讀取設定失敗：{error}"
+  },
+  "optionsSaveFailed": {
+    "message": "儲存失敗：{error}"
+  },
+  "optionsUnknownError": {
+    "message": "未知錯誤"
+  }
+}

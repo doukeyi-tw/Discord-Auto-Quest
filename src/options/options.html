@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title data-i18n="optionsTitle">任務設定</title>
+    <link rel="stylesheet" href="options.css">
+    <script src="options.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-head">
+        <p class="eyebrow">Discord Auto Quest <span class="version">v1.0.0</span></p>
+        <h1 data-i18n="optionsTitle">任務設定</h1>
+        <p class="lede" data-i18n="optionsLede">調整自動化開關、併發數與請求節奏。變更會在下次開始執行時套用。</p>
+      </header>
+
+      <form id="settings-form" class="card" novalidate>
+        <section class="group">
+          <h2 data-i18n="optionsAutomation">自動化</h2>
+          <label class="toggle">
+            <input id="autoStart" name="autoStart" type="checkbox">
+            <span>
+              <strong data-i18n="optionsAutoStart">進入任務頁自動開始</strong>
+              <small data-i18n="optionsAutoStartHint">開啟 /quest-home 後等待 3 秒自動啟動。</small>
+            </span>
+          </label>
+          <label class="toggle">
+            <input id="autoEnroll" name="autoEnroll" type="checkbox">
+            <span>
+              <strong data-i18n="optionsAutoEnroll">自動接取任務</strong>
+              <small data-i18n="optionsAutoEnrollHint">只接取尚未開始且類型受支援的任務。</small>
+            </span>
+          </label>
+          <label class="toggle">
+            <input id="autoRescan" name="autoRescan" type="checkbox">
+            <span>
+              <strong data-i18n="optionsAutoRescan">完成後定期重掃</strong>
+              <small data-i18n="optionsAutoRescanHint">每 5 分鐘重新檢查一次新任務。</small>
+            </span>
+          </label>
+          <label class="toggle">
+            <input id="videoProbe" name="videoProbe" type="checkbox">
+            <span>
+              <strong data-i18n="optionsVideoProbe">影片倍速探測</strong>
+              <small data-i18n="optionsVideoProbeHint">連續全額授予後小幅提高上限，遇到限制立即收回。</small>
+            </span>
+          </label>
+        </section>
+
+        <section class="group">
+          <h2 data-i18n="optionsPacing">併發與節奏</h2>
+          <div class="field">
+            <label for="concurrency" data-i18n="optionsConcurrency">同時執行的任務數</label>
+            <input id="concurrency" name="concurrency" type="number" min="1" max="10" step="1" required>
+            <small data-i18n="optionsConcurrencyHint">1–10，預設 5。</small>
+          </div>
+          <div class="field">
+            <label for="videoStepMs" data-i18n="optionsVideoStepMs">影片步進間隔（毫秒）</label>
+            <input id="videoStepMs" name="videoStepMs" type="number" min="500" max="5000" step="100" required>
+            <small data-i18n="optionsVideoStepMsHint">500–5000，預設 1000。</small>
+          </div>
+        </section>
+
+        <section class="group">
+          <h2 data-i18n="optionsLogging">記錄</h2>
+          <div class="field">
+            <label for="logLevel" data-i18n="optionsLogLevel">Console 日誌層級</label>
+            <select id="logLevel" name="logLevel">
+              <option value="silent" data-i18n="optionsLogSilent">silent（關閉）</option>
+              <option value="error" data-i18n="optionsLogError">error（只記錯誤）</option>
+              <option value="warn" data-i18n="optionsLogWarn">warn（警告與錯誤）</option>
+              <option value="info" data-i18n="optionsLogInfo">info（完整）</option>
+            </select>
+          </div>
+        </section>
+
+        <footer class="actions">
+          <button type="submit" class="save" data-i18n="optionsSave">儲存設定</button>
+          <p id="save-status" class="status" role="status" aria-live="polite"></p>
+        </footer>
+      </form>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,289 @@
+{
+  "actionStart": {
+    "message": "Start quests"
+  },
+  "actionForceReset": {
+    "message": "Reset"
+  },
+  "actionStop": {
+    "message": "Stop"
+  },
+  "appDescription": {
+    "message": "Automatically complete Discord quests in the browser without any manual work",
+    "description": "Extension description shown in the browser's extension list."
+  },
+  "appName": {
+    "message": "Discord Auto Quest",
+    "description": "Extension name shown in the browser's extension list."
+  },
+  "buttonError": {
+    "message": "Error",
+    "description": "Generic button label after a failure."
+  },
+  "buttonExtensionError": {
+    "message": "Extension Error",
+    "description": "Button label when the extension context is unavailable (e.g. after a reload)."
+  },
+  "buttonRunning": {
+    "message": "Running...",
+    "description": "Button label while quests are being completed."
+  },
+  "buttonStarting": {
+    "message": "Starting...",
+    "description": "Button label while the quest code is being injected."
+  },
+  "buttonStopping": {
+    "message": "Stopping...",
+    "description": "Button label after the user clicks to stop a run."
+  },
+  "creditsBy": {
+    "message": "Credits by ",
+    "description": "Prefix before the author link at the bottom of the panel. Keep the trailing space."
+  },
+  "panelEmpty": {
+    "message": "No quests running yet.",
+    "description": "Placeholder inside the progress panel before a run starts."
+  },
+  "panelEyebrow": {
+    "message": "Boring Team"
+  },
+  "progressClaimDisabled": {
+    "message": "Not ready"
+  },
+  "progressClaimChecking": {
+    "message": "Checking..."
+  },
+  "progressClaimUnconfirmed": {
+    "message": "Not confirmed"
+  },
+  "progressClaimManual": {
+    "message": "Claim now",
+    "description": "Manual claim action for a completed quest."
+  },
+  "progressClaimMissing": {
+    "message": "NOT ON PAGE",
+    "description": "Row action after the quest card could not be found"
+  },
+  "progressClaimNoButton": {
+    "message": "No claim button"
+  },
+  "progressClaimed": {
+    "message": "CLAIMED"
+  },
+  "progressEnrolling": {
+    "message": "ACCEPTING"
+  },
+  "progressFailed": {
+    "message": "FAILED",
+    "description": "Replaces the progress numbers when a quest gave up."
+  },
+  "progressLocked": {
+    "message": "LOCKED"
+  },
+  "progressSkipped": {
+    "message": "SKIPPED"
+  },
+  "progressUnsupported": {
+    "message": "UNSUPPORTED"
+  },
+  "reasonClaimDisabled": {
+    "message": "The claim button is disabled - finish the captcha on the page first."
+  },
+  "reasonClaimManual": {
+    "message": "Presses the claim button on this quest card."
+  },
+  "reasonClaimMissing": {
+    "message": "Could not find this quest on the page - scroll the quest list or reload.",
+    "description": "Tooltip when the quest card could not be found"
+  },
+  "reasonClaimNoButton": {
+    "message": "This card has no claim button; it may already be claimed or the quest is not finished."
+  },
+  "reasonEnrollmentBlocked": {
+    "message": "Enrollment is temporarily blocked"
+  },
+  "reasonExpired": {
+    "message": "Expired"
+  },
+  "reasonNotAccepted": {
+    "message": "Not accepted yet"
+  },
+  "reasonRegionLocked": {
+    "message": "Not available in your region"
+  },
+  "reasonUnsupported": {
+    "message": "This quest type is not automated"
+  },
+  "statusAllCompleted": {
+    "message": "All quests completed",
+    "description": "Shown when the whole queue finished successfully."
+  },
+  "statusCancelled": {
+    "message": "Stopped",
+    "description": "Shown when the user stopped the run."
+  },
+  "statusDone": {
+    "message": "Done",
+    "description": "Fallback label when a run finishes without a specific status."
+  },
+  "statusIdle": {
+    "message": "Idle"
+  },
+  "statusNoActiveQuests": {
+    "message": "No active quests",
+    "description": "Shown when no uncompleted, enrolled quest was found."
+  },
+  "statusQuestsFailed": {
+    "message": "$COUNT$ quest(s) failed",
+    "description": "Shown when some quests in the queue gave up.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "statusSuspended": {
+    "message": "Quest access suspended"
+  },
+  "statusScanning": {
+    "message": "Scanning..."
+  },
+  "statusCooldown": {
+    "message": "Cooling down {time}"
+  },
+  "statusCooldownDone": {
+    "message": "Cooldown finished; ready to start"
+  },
+  "statusCircuitAuth": {
+    "message": "Session expired; emergency stop"
+  },
+  "statusCircuitForbidden": {
+    "message": "Request rejected; emergency stop"
+  },
+  "statusCircuitQuestRestricted": {
+    "message": "Quest access restricted; emergency stop"
+  },
+  "statusCircuitAccount": {
+    "message": "Account anomaly signal; emergency stop"
+  },
+  "statusStructureChanged": {
+    "message": "Discord structure changed"
+  },
+  "statusNetworkTimeout": {
+    "message": "Network timeout"
+  },
+  "statusNotQuestHome": {
+    "message": "Not on the Quest page"
+  },
+  "statusNotAccepted": {
+    "message": "Quest not accepted"
+  },
+  "statusNoResponse": {
+    "message": "Engine not responding; use Reset"
+  },
+  "statusBusy": {
+    "message": "Another tab is already running"
+  },
+  "statusWaiting": {
+    "message": "Waiting"
+  },
+  "summaryDiagnostic": {
+    "message": "Diagnostic: {code}"
+  },
+  "summaryNextScan": {
+    "message": "next scan in {time}"
+  },
+  "summaryProgress": {
+    "message": "{done}/{total} done"
+  },
+  "togglePanel": {
+    "message": "Show quest progress",
+    "description": "Tooltip and accessible name of the expand/collapse arrow."
+  },
+  "unknownQuest": {
+    "message": "Unknown quest",
+    "description": "Fallback name for a quest the API did not name."
+  },
+  "optionsTitle": {
+    "message": "Quest settings"
+  },
+  "optionsLede": {
+    "message": "Tune automation switches, concurrency, and request pacing. Changes apply the next time a run starts."
+  },
+  "optionsAutomation": {
+    "message": "Automation"
+  },
+  "optionsAutoStart": {
+    "message": "Start automatically on the quest page"
+  },
+  "optionsAutoStartHint": {
+    "message": "Wait 3 seconds after opening /quest-home, then start."
+  },
+  "optionsAutoEnroll": {
+    "message": "Accept quests automatically"
+  },
+  "optionsAutoEnrollHint": {
+    "message": "Only accepts quests that have not started and use a supported type."
+  },
+  "optionsAutoRescan": {
+    "message": "Rescan periodically after finishing"
+  },
+  "optionsAutoRescanHint": {
+    "message": "Recheck for new quests every 5 minutes."
+  },
+  "optionsVideoProbe": {
+    "message": "Video speed probing"
+  },
+  "optionsVideoProbeHint": {
+    "message": "Raises the cap slightly after repeated full grants and backs off as soon as the server pushes back."
+  },
+  "optionsPacing": {
+    "message": "Concurrency and pacing"
+  },
+  "optionsConcurrency": {
+    "message": "Quests running at once"
+  },
+  "optionsConcurrencyHint": {
+    "message": "1–10, default 5."
+  },
+  "optionsVideoStepMs": {
+    "message": "Video step interval (ms)"
+  },
+  "optionsVideoStepMsHint": {
+    "message": "500–5000, default 1000."
+  },
+  "optionsLogging": {
+    "message": "Logging"
+  },
+  "optionsLogLevel": {
+    "message": "Console log level"
+  },
+  "optionsLogSilent": {
+    "message": "silent (off)"
+  },
+  "optionsLogError": {
+    "message": "error (errors only)"
+  },
+  "optionsLogWarn": {
+    "message": "warn (warnings and errors)"
+  },
+  "optionsLogInfo": {
+    "message": "info (everything)"
+  },
+  "optionsSave": {
+    "message": "Save settings"
+  },
+  "optionsSaved": {
+    "message": "Saved. Applies the next time a run starts."
+  },
+  "optionsLoadFailed": {
+    "message": "Could not load settings: {error}"
+  },
+  "optionsSaveFailed": {
+    "message": "Could not save settings: {error}"
+  },
+  "optionsUnknownError": {
+    "message": "Unknown error"
+  }
+}

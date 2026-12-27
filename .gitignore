@@ -1,0 +1,8 @@
+node_modules/
+dist/
+_metadata/
+.env*
+*.log
+*.zip
+backup-*/
+release/
